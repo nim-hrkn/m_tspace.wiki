@@ -1,0 +1,10 @@
+Welcome to the m_tspace wiki!
+1. installation
+
+1.1 Download tsp98.f and prmtsp.f from http://aquarius.mp.es.osaka-u.ac.jp/~tspace/tspace_main/index.html
+1.2 Place tsp98.f and prmtsp.f in the m_tspace/ directory. Now the directory looks like
+<pre>
+README.md  gen.f90    m_gen.f90    make_gen.f90  makefile  testmain.f90  tsp98.f
+credit     genwy.f90  m_genwy.f90  make_wy.f90   prmtsp.f  tsp98.diff    wy.f90
+</pre>
+1.3 change makefile and make the library 'm_tsp.a'
