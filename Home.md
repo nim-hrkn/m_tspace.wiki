@@ -10,3 +10,5 @@ README.md  gen.f90    m_gen.f90    make_gen.f90  makefile  testmain.f90  tsp98.f
 credit     genwy.f90  m_genwy.f90  make_wy.f90   prmtsp.f  tsp98.diff    wy.f90
 </pre>
 1.3 change makefile and make the library 'm_tsp.a'
+
+<h1>This program is made for find_wy</h1>
